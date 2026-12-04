@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PaintView - Art Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🎨 PaintView</h1>
+        <p>Explore the Beauty of Art</p>
+    </header>
+
+    <main>
+
+        <section class="gallery">
+
+            <h2>Our Art Gallery</h2>
+
+            <figure>
+                <img id="painting"
+                     src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=800"
+                     alt="Abstract painting">
+
+                <figcaption id="caption">
+                    Abstract Art
+                </figcaption>
+            </figure>
+
+            <div class="buttons">
+                <button onclick="previousPainting()">
+                    Previous
+                </button>
+
+                <button onclick="nextPainting()">
+                    Next
+                </button>
+            </div>
+
+            <p id="count">Painting 1 of 5</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 PaintView | Online Art Gallery</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
